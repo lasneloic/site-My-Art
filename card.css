@@ -1,0 +1,50 @@
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center; 
+    padding: 40px 0;
+    align-items: flex-start; 
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    
+    
+    flex: 0 1 380px; 
+    
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;       
+    height: auto;      
+    display: block;    
+}
+
+.card-text {
+    padding: 25px;
+    text-align: center;
+}
+
+.card-text h3 {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+    color: #8e7dbe;
+}
+
+.card-text p {
+    margin: 0;
+    color: #666;
+    font-size: 16px;
+    line-height: 1.5;
+}
